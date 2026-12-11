@@ -2,6 +2,18 @@
 
 **Repository:** `RedHat-RPA-Challenge`
 
+## Developer / Profile Information
+
+- **First Name:** Abdulrahman
+- **Last Name:** Khattab
+- **Company Name:** Pi
+- **Role in Company:** UiPath Developer
+- **Job Title:** UiPath Developer
+- **Email:** `aaa.khattab10@gmail.com`
+- **Phone Number:** `01115588729`
+- **Address:** Ismailia
+- **Profile Data File:** `data/profile.json` (kept separate from `data/challenge.xlsx`, which preserves the official 10-employee RPA Challenge dataset required for 100% / 70-of-70 live scoring)
+
 An independent, standalone Python 3 and Playwright automation project built for **Red Hat Enterprise Linux (RHEL 10)** that reproduces the employee onboarding workflow from an RPA Challenge reference workflow without requiring UiPath Studio or Windows.
 
 > **Disclaimer:** This is an independent project developed for execution on Red Hat Enterprise Linux (RHEL). It has no official Red Hat affiliation, endorsement, or certification.
@@ -51,7 +63,7 @@ RedHat-RPA-Challenge/
 │   ├── __init__.py
 │   ├── test_excel_handler.py
 │   └── test_automation_and_reporting.py
-├── data/                      # Downloaded / input Excel spreadsheets
+├── data/                      # Downloaded / input Excel spreadsheets and profile.json
 ├── screenshots/               # Real execution screenshots
 ├── reports/                   # JSON and Markdown execution reports
 ├── logs/                      # Timestamped execution log files
@@ -130,7 +142,8 @@ Or directly via `pytest`:
 
 ## Outputs
 
-- **Input Data**: `data/challenge.xlsx`
+- **Input Data**: `data/challenge.xlsx` (official 10-employee challenge dataset)
+- **Developer Profile**: `data/profile.json`
 - **Screenshots**: `screenshots/01_initial_page.png` through `screenshots/06_final_result.png`
 - **Reports**: `reports/execution_report.json` and `reports/execution_report.md`
 - **Logs**: `logs/rpa_challenge_<UTC_TIMESTAMP>.log`

@@ -1,13 +1,13 @@
 {
-  "run_id": "20261211T014646Z",
-  "started_at_utc": "2026-12-11T01:46:46Z",
-  "finished_at_utc": "2026-12-11T01:46:53Z",
+  "run_id": "20261211T123311Z",
+  "started_at_utc": "2026-12-11T12:33:11Z",
+  "finished_at_utc": "2026-12-11T12:33:18Z",
   "status": "SUCCESS",
   "target_url": "https://rpachallenge.com/",
   "headless": true,
   "os_platform": "Linux-6.12.0-264.24.1.el10_3.x86_64-x86_64-with-glibc2.39",
   "python_version": "3.12.16",
-  "log_file": "logs/rpa_challenge_20261211T014646Z.log",
+  "log_file": "logs/rpa_challenge_20261211T123311Z.log",
   "validation": {
     "file_path": "/home/khattab/Projects/UiPath/rpa_challenge_linux/data/challenge.xlsx",
     "sheet_name": "Sheet1",
@@ -39,15 +39,15 @@
       "employee_name": "John Smith",
       "email": "jsmith@itsolutions.co.uk",
       "resolved_field_ids": {
-        "First Name": "id=XXAjY|name=XXAjY",
-        "Last Name": "id=DmTMv|name=DmTMv",
-        "Company Name": "id=XC2yX|name=XC2yX",
-        "Role in Company": "id=ksUus|name=ksUus",
-        "Address": "id=e9zfj|name=e9zfj",
-        "Email": "id=rZRbx|name=rZRbx",
-        "Phone Number": "id=JkmjK|name=JkmjK"
+        "First Name": "id=sBE5l|name=sBE5l",
+        "Last Name": "id=MLoOO|name=MLoOO",
+        "Company Name": "id=BYpao|name=BYpao",
+        "Role in Company": "id=0Xfte|name=0Xfte",
+        "Address": "id=mRFLU|name=mRFLU",
+        "Email": "id=43tT9|name=43tT9",
+        "Phone Number": "id=qYvW1|name=qYvW1"
       },
-      "duration_ms": 306.28515500575304,
+      "duration_ms": 291.7706470000212,
       "status": "SUBMITTED",
       "error": null
     },
@@ -56,15 +56,15 @@
       "employee_name": "Jane Dorsey",
       "email": "jdorsey@mc.com",
       "resolved_field_ids": {
-        "First Name": "id=1E0pO|name=1E0pO",
-        "Last Name": "id=YvKGx|name=YvKGx",
-        "Company Name": "id=0rrcK|name=0rrcK",
-        "Role in Company": "id=HBsMM|name=HBsMM",
-        "Address": "id=JgAJ0|name=JgAJ0",
-        "Email": "id=Rrm3a|name=Rrm3a",
-        "Phone Number": "id=FJEHQ|name=FJEHQ"
+        "First Name": "id=Z7gOW|name=Z7gOW",
+        "Last Name": "id=sSkE0|name=sSkE0",
+        "Company Name": "id=dOZKW|name=dOZKW",
+        "Role in Company": "id=LYlhx|name=LYlhx",
+        "Address": "id=8BOQS|name=8BOQS",
+        "Email": "id=cizrL|name=cizrL",
+        "Phone Number": "id=w3Jul|name=w3Jul"
       },
-      "duration_ms": 168.46730900579132,
+      "duration_ms": 148.02472499991381,
       "status": "SUBMITTED",
       "error": null
     },
@@ -73,15 +73,15 @@
       "employee_name": "Albert Kipling",
       "email": "kipling@waterfront.com",
       "resolved_field_ids": {
-        "First Name": "id=fRjKZ|name=fRjKZ",
-        "Last Name": "id=kvKPk|name=kvKPk",
-        "Company Name": "id=QDxhX|name=QDxhX",
-        "Role in Company": "id=xwX6R|name=xwX6R",
-        "Address": "id=riMpO|name=riMpO",
-        "Email": "id=2PN0g|name=2PN0g",
-        "Phone Number": "id=CuQwE|name=CuQwE"
+        "First Name": "id=U3M4Q|name=U3M4Q",
+        "Last Name": "id=aEocJ|name=aEocJ",
+        "Company Name": "id=lvDE9|name=lvDE9",
+        "Role in Company": "id=xAxh0|name=xAxh0",
+        "Address": "id=aC75P|name=aC75P",
+        "Email": "id=XZLID|name=XZLID",
+        "Phone Number": "id=DQYcb|name=DQYcb"
       },
-      "duration_ms": 146.5638519875938,
+      "duration_ms": 131.99386900009813,
       "status": "SUBMITTED",
       "error": null
     },
@@ -90,15 +90,15 @@
       "employee_name": "Michael Robertson",
       "email": "mrobertson@mc.com",
       "resolved_field_ids": {
-        "First Name": "id=RQyCI|name=RQyCI",
-        "Last Name": "id=XkX2Y|name=XkX2Y",
-        "Company Name": "id=shPPW|name=shPPW",
-        "Role in Company": "id=JlRN7|name=JlRN7",
-        "Address": "id=YSKyT|name=YSKyT",
-        "Email": "id=5LMxh|name=5LMxh",
-        "Phone Number": "id=Peo7t|name=Peo7t"
+        "First Name": "id=mFJYZ|name=mFJYZ",
+        "Last Name": "id=MM43P|name=MM43P",
+        "Company Name": "id=OP8Lf|name=OP8Lf",
+        "Role in Company": "id=yHZkI|name=yHZkI",
+        "Address": "id=VcIAm|name=VcIAm",
+        "Email": "id=Cla1A|name=Cla1A",
+        "Phone Number": "id=CUaCX|name=CUaCX"
       },
-      "duration_ms": 150.30244599620346,
+      "duration_ms": 133.63904700008788,
       "status": "SUBMITTED",
       "error": null
     },
@@ -107,15 +107,15 @@
       "employee_name": "Doug Derrick",
       "email": "dderrick@timepath.co.uk",
       "resolved_field_ids": {
-        "First Name": "id=eyMJR|name=eyMJR",
-        "Last Name": "id=QfXMz|name=QfXMz",
-        "Company Name": "id=yaxHZ|name=yaxHZ",
-        "Role in Company": "id=RHXaf|name=RHXaf",
-        "Address": "id=6xkgS|name=6xkgS",
-        "Email": "id=6v4uE|name=6v4uE",
-        "Phone Number": "id=Q3IKW|name=Q3IKW"
+        "First Name": "id=vT5JG|name=vT5JG",
+        "Last Name": "id=4GnSm|name=4GnSm",
+        "Company Name": "id=AeRMV|name=AeRMV",
+        "Role in Company": "id=qu8ap|name=qu8ap",
+        "Address": "id=Yy71G|name=Yy71G",
+        "Email": "id=9uhYY|name=9uhYY",
+        "Phone Number": "id=o1IFE|name=o1IFE"
       },
-      "duration_ms": 265.94294598908164,
+      "duration_ms": 250.01042500002768,
       "status": "SUBMITTED",
       "error": null
     },
@@ -124,15 +124,15 @@
       "employee_name": "Jessie Marlowe",
       "email": "jmarlowe@aperture.us",
       "resolved_field_ids": {
-        "First Name": "id=JB9z6|name=JB9z6",
-        "Last Name": "id=6iUtL|name=6iUtL",
-        "Company Name": "id=MgTeH|name=MgTeH",
-        "Role in Company": "id=D9tcL|name=D9tcL",
-        "Address": "id=z3d1T|name=z3d1T",
-        "Email": "id=tl1DC|name=tl1DC",
-        "Phone Number": "id=v3j4g|name=v3j4g"
+        "First Name": "id=ZsLUO|name=ZsLUO",
+        "Last Name": "id=WNOaD|name=WNOaD",
+        "Company Name": "id=pCkaJ|name=pCkaJ",
+        "Role in Company": "id=hhCMB|name=hhCMB",
+        "Address": "id=dugrK|name=dugrK",
+        "Email": "id=T1e4U|name=T1e4U",
+        "Phone Number": "id=Zjc4Q|name=Zjc4Q"
       },
-      "duration_ms": 148.87638499203604,
+      "duration_ms": 133.6720350000178,
       "status": "SUBMITTED",
       "error": null
     },
@@ -141,15 +141,15 @@
       "employee_name": "Stan Hamm",
       "email": "shamm@sugarwell.org",
       "resolved_field_ids": {
-        "First Name": "id=ZGmZe|name=ZGmZe",
-        "Last Name": "id=jmg0E|name=jmg0E",
-        "Company Name": "id=yN662|name=yN662",
-        "Role in Company": "id=lblTj|name=lblTj",
-        "Address": "id=8o50o|name=8o50o",
-        "Email": "id=QSjeV|name=QSjeV",
-        "Phone Number": "id=8cczS|name=8cczS"
+        "First Name": "id=rzzMG|name=rzzMG",
+        "Last Name": "id=GmGUw|name=GmGUw",
+        "Company Name": "id=hXCzD|name=hXCzD",
+        "Role in Company": "id=iNmDf|name=iNmDf",
+        "Address": "id=2FdG1|name=2FdG1",
+        "Email": "id=x12ER|name=x12ER",
+        "Phone Number": "id=5mXoj|name=5mXoj"
       },
-      "duration_ms": 160.08073900593445,
+      "duration_ms": 132.89680999992015,
       "status": "SUBMITTED",
       "error": null
     },
@@ -158,15 +158,15 @@
       "employee_name": "Michelle Norton",
       "email": "mnorton@aperture.us",
       "resolved_field_ids": {
-        "First Name": "id=VHqyB|name=VHqyB",
-        "Last Name": "id=Q7Egf|name=Q7Egf",
-        "Company Name": "id=sYGB3|name=sYGB3",
-        "Role in Company": "id=HQ6ep|name=HQ6ep",
-        "Address": "id=mZNEb|name=mZNEb",
-        "Email": "id=Rp19J|name=Rp19J",
-        "Phone Number": "id=dCZuv|name=dCZuv"
+        "First Name": "id=pEwVG|name=pEwVG",
+        "Last Name": "id=Vlqrg|name=Vlqrg",
+        "Company Name": "id=GRH9v|name=GRH9v",
+        "Role in Company": "id=fTwlz|name=fTwlz",
+        "Address": "id=mbYw6|name=mbYw6",
+        "Email": "id=NXJSb|name=NXJSb",
+        "Phone Number": "id=iuvaZ|name=iuvaZ"
       },
-      "duration_ms": 155.8696459978819,
+      "duration_ms": 132.22563799990894,
       "status": "SUBMITTED",
       "error": null
     },
@@ -175,15 +175,15 @@
       "employee_name": "Stacy Shelby",
       "email": "sshelby@techdev.com",
       "resolved_field_ids": {
-        "First Name": "id=14J0W|name=14J0W",
-        "Last Name": "id=6QGSM|name=6QGSM",
-        "Company Name": "id=1UWoO|name=1UWoO",
-        "Role in Company": "id=RCBwl|name=RCBwl",
-        "Address": "id=j55Z7|name=j55Z7",
-        "Email": "id=Yf90H|name=Yf90H",
-        "Phone Number": "id=gbUkb|name=gbUkb"
+        "First Name": "id=7ks9B|name=7ks9B",
+        "Last Name": "id=gkMEY|name=gkMEY",
+        "Company Name": "id=NdaRN|name=NdaRN",
+        "Role in Company": "id=GoBrR|name=GoBrR",
+        "Address": "id=5XJy9|name=5XJy9",
+        "Email": "id=lS6S6|name=lS6S6",
+        "Phone Number": "id=AzLgW|name=AzLgW"
       },
-      "duration_ms": 133.8157870050054,
+      "duration_ms": 133.64979300013147,
       "status": "SUBMITTED",
       "error": null
     },
@@ -192,26 +192,26 @@
       "employee_name": "Lara Palmer",
       "email": "lpalmer@timepath.co.uk",
       "resolved_field_ids": {
-        "First Name": "id=5cxFs|name=5cxFs",
-        "Last Name": "id=J016q|name=J016q",
-        "Company Name": "id=G3vuF|name=G3vuF",
-        "Role in Company": "id=rRHMT|name=rRHMT",
-        "Address": "id=KUjz0|name=KUjz0",
-        "Email": "id=5DXaR|name=5DXaR",
-        "Phone Number": "id=KHEUp|name=KHEUp"
+        "First Name": "id=JLg9J|name=JLg9J",
+        "Last Name": "id=k7zA2|name=k7zA2",
+        "Company Name": "id=MTjtf|name=MTjtf",
+        "Role in Company": "id=Qtbhw|name=Qtbhw",
+        "Address": "id=927si|name=927si",
+        "Email": "id=Ye9Da|name=Ye9Da",
+        "Phone Number": "id=CJ7Vw|name=CJ7Vw"
       },
-      "duration_ms": 250.32677900162525,
+      "duration_ms": 251.295626000001,
       "status": "SUBMITTED",
       "error": null
     }
   ],
   "outcome": {
     "congratulations_text": "Congratulations!",
-    "result_message": "Your success rate is 100% ( 70 out of 70 fields) in 2013 milliseconds",
+    "result_message": "Your success rate is 100% ( 70 out of 70 fields) in 1865 milliseconds",
     "success_rate_percent": 100.0,
     "fields_correct": 70,
     "fields_total": 70,
-    "site_reported_ms": 2013,
+    "site_reported_ms": 1865,
     "verified": true
   },
   "screenshots": [

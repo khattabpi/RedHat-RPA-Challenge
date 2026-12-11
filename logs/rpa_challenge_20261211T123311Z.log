@@ -1,0 +1,27 @@
+2026-12-11 14:33:11 | INFO     | rpa_challenge | Initialized RPA Challenge run 20261211T123311Z (headless=True)
+2026-12-11 14:33:11 | INFO     | rpa_challenge | Starting Playwright Chromium (headless=True) -> https://rpachallenge.com/
+2026-12-11 14:33:15 | INFO     | rpa_challenge | Opened RPA Challenge website successfully: Rpa Challenge
+2026-12-11 14:33:15 | INFO     | rpa_challenge | Captured screenshot: screenshots/01_initial_page.png
+2026-12-11 14:33:15 | INFO     | rpa_challenge | Clicking 'Download Excel' to fetch onboarding spreadsheet...
+2026-12-11 14:33:16 | INFO     | rpa_challenge | Saved downloaded Excel file (challenge.xlsx -> /home/khattab/Projects/UiPath/rpa_challenge_linux/data/challenge.xlsx)
+2026-12-11 14:33:16 | INFO     | rpa_challenge | Reading employee onboarding Excel file: /home/khattab/Projects/UiPath/rpa_challenge_linux/data/challenge.xlsx
+2026-12-11 14:33:16 | INFO     | rpa_challenge | Validated 10 employee records from sheet 'Sheet1' (raw headers=['First Name', 'Last Name ', 'Company Name', 'Role in Company', 'Address', 'Email', 'Phone Number'])
+2026-12-11 14:33:16 | INFO     | rpa_challenge | Clicked 'Start' button; challenge round 1 active.
+2026-12-11 14:33:16 | INFO     | rpa_challenge | Captured screenshot: screenshots/02_challenge_started.png
+2026-12-11 14:33:16 | INFO     | rpa_challenge | Captured screenshot: screenshots/03_round_01_filled.png
+2026-12-11 14:33:16 | INFO     | rpa_challenge | Submitted round 1/10: John Smith (jsmith@itsolutions.co.uk) in 291.8 ms
+2026-12-11 14:33:17 | INFO     | rpa_challenge | Submitted round 2/10: Jane Dorsey (jdorsey@mc.com) in 148.0 ms
+2026-12-11 14:33:17 | INFO     | rpa_challenge | Submitted round 3/10: Albert Kipling (kipling@waterfront.com) in 132.0 ms
+2026-12-11 14:33:17 | INFO     | rpa_challenge | Submitted round 4/10: Michael Robertson (mrobertson@mc.com) in 133.6 ms
+2026-12-11 14:33:17 | INFO     | rpa_challenge | Captured screenshot: screenshots/04_round_05_filled.png
+2026-12-11 14:33:17 | INFO     | rpa_challenge | Submitted round 5/10: Doug Derrick (dderrick@timepath.co.uk) in 250.0 ms
+2026-12-11 14:33:17 | INFO     | rpa_challenge | Submitted round 6/10: Jessie Marlowe (jmarlowe@aperture.us) in 133.7 ms
+2026-12-11 14:33:17 | INFO     | rpa_challenge | Submitted round 7/10: Stan Hamm (shamm@sugarwell.org) in 132.9 ms
+2026-12-11 14:33:17 | INFO     | rpa_challenge | Submitted round 8/10: Michelle Norton (mnorton@aperture.us) in 132.2 ms
+2026-12-11 14:33:18 | INFO     | rpa_challenge | Submitted round 9/10: Stacy Shelby (sshelby@techdev.com) in 133.6 ms
+2026-12-11 14:33:18 | INFO     | rpa_challenge | Captured screenshot: screenshots/05_round_10_filled.png
+2026-12-11 14:33:18 | INFO     | rpa_challenge | Submitted round 10/10: Lara Palmer (lpalmer@timepath.co.uk) in 251.3 ms
+2026-12-11 14:33:18 | INFO     | rpa_challenge | Final challenge output: Congratulations! | Your success rate is 100% ( 70 out of 70 fields) in 1865 milliseconds (verified=True)
+2026-12-11 14:33:18 | INFO     | rpa_challenge | Captured screenshot: screenshots/06_final_result.png
+2026-12-11 14:33:18 | INFO     | rpa_challenge | RPA Challenge workflow completed and verified successfully.
+2026-12-11 14:33:18 | INFO     | rpa_challenge | Execution reports saved: /home/khattab/Projects/UiPath/rpa_challenge_linux/reports/execution_report.json, /home/khattab/Projects/UiPath/rpa_challenge_linux/reports/execution_report.md

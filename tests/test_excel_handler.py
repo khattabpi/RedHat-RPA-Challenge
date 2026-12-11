@@ -39,13 +39,13 @@ def test_valid_excel_with_trailing_header_space(tmp_path: Path) -> None:
     ]
     rows = [
         [
-            "John",
-            "Smith",
-            "IT Solutions",
-            "Analyst",
-            "98 North Road",
-            "jsmith@itsolutions.co.uk",
-            40716543298,
+            "Abdulrahman",
+            "Khattab",
+            "Pi",
+            "UiPath Developer",
+            "Ismailia",
+            "aaa.khattab10@gmail.com",
+            "01115588729",
         ],
         [
             "Jane",
@@ -64,8 +64,9 @@ def test_valid_excel_with_trailing_header_space(tmp_path: Path) -> None:
     assert summary.valid is True
     assert summary.row_count == 2
     assert summary.normalized_columns == list(REQUIRED_COLUMNS)
-    assert records[0].last_name == "Smith"
-    assert records[0].phone_number == "40716543298"
+    assert records[0].last_name == "Khattab"
+    assert records[0].phone_number == "01115588729"
+    assert records[1].phone_number == "40791345621"
     assert records[1].to_form_fields()["Email"] == "jdorsey@mc.com"
 
 
@@ -90,7 +91,7 @@ def test_missing_required_column_raises_validation_error(tmp_path: Path) -> None
     excel_file = _create_workbook(
         tmp_path / "missing_col.xlsx",
         headers,
-        [["John", "Smith", "IT Solutions", "Analyst", "98 North Road", "a@b.com"]],
+        [["Abdulrahman", "Khattab", "Pi", "UiPath Developer", "Ismailia", "a@b.com"]],
     )
     with pytest.raises(DataValidationError, match="Missing required columns"):
         load_and_validate_excel(excel_file)
@@ -107,7 +108,7 @@ def test_invalid_email_and_empty_field_raise_validation_error(tmp_path: Path) ->
         tmp_path / "bad_data.xlsx",
         list(REQUIRED_COLUMNS),
         [
-            ["John", "", "IT Solutions", "Analyst", "98 North Road", "not-an-email", "abc"],
+            ["Abdulrahman", "", "Pi", "UiPath Developer", "Ismailia", "not-an-email", "abc"],
         ],
     )
     with pytest.raises(DataValidationError) as exc_info:

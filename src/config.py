@@ -56,6 +56,10 @@ class AppConfig:
             return self.input_file
         return self.data_dir / "challenge.xlsx"
 
+    @property
+    def profile_file(self) -> Path:
+        return self.data_dir / "profile.json"
+
     def ensure_directories(self) -> None:
         """Create required output directories if they do not exist."""
         for directory in (

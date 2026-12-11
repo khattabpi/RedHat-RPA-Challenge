@@ -2,15 +2,15 @@
 
 ## Summary
 
-- **Run ID**: `20261211T014646Z`
+- **Run ID**: `20261211T123311Z`
 - **Status**: `SUCCESS`
-- **Started (UTC)**: `2026-12-11T01:46:46Z`
-- **Finished (UTC)**: `2026-12-11T01:46:53Z`
+- **Started (UTC)**: `2026-12-11T12:33:11Z`
+- **Finished (UTC)**: `2026-12-11T12:33:18Z`
 - **Target URL**: https://rpachallenge.com/
 - **Browser Mode**: `headless`
 - **Platform**: `Linux-6.12.0-264.24.1.el10_3.x86_64-x86_64-with-glibc2.39`
 - **Python**: `3.12.16`
-- **Log File**: `logs/rpa_challenge_20261211T014646Z.log`
+- **Log File**: `logs/rpa_challenge_20261211T123311Z.log`
 
 ## Input Data Validation
 
@@ -24,26 +24,26 @@
 ## Final Challenge Verification
 
 - **Headline**: Congratulations!
-- **Result Message**: Your success rate is 100% ( 70 out of 70 fields) in 2013 milliseconds
+- **Result Message**: Your success rate is 100% ( 70 out of 70 fields) in 1865 milliseconds
 - **Success Rate**: `100.00%`
 - **Fields Correct**: `70 / 70`
-- **Challenge Timer (ms)**: `2013`
+- **Challenge Timer (ms)**: `1865`
 - **Verification Passed**: `True`
 
 ## Round-by-Round Execution
 
 | Round | Employee | Email | Duration (ms) | Status | Sample Dynamic Input IDs |
 |------:|----------|-------|--------------:|--------|--------------------------|
-| 1 | John Smith | jsmith@itsolutions.co.uk | 306.3 | SUBMITTED | `First Name=id=XXAjY|name=XXAjY, Last Name=id=DmTMv|name=DmTMv, Company Name=id=XC2yX|name=XC2yX` |
-| 2 | Jane Dorsey | jdorsey@mc.com | 168.5 | SUBMITTED | `First Name=id=1E0pO|name=1E0pO, Last Name=id=YvKGx|name=YvKGx, Company Name=id=0rrcK|name=0rrcK` |
-| 3 | Albert Kipling | kipling@waterfront.com | 146.6 | SUBMITTED | `First Name=id=fRjKZ|name=fRjKZ, Last Name=id=kvKPk|name=kvKPk, Company Name=id=QDxhX|name=QDxhX` |
-| 4 | Michael Robertson | mrobertson@mc.com | 150.3 | SUBMITTED | `First Name=id=RQyCI|name=RQyCI, Last Name=id=XkX2Y|name=XkX2Y, Company Name=id=shPPW|name=shPPW` |
-| 5 | Doug Derrick | dderrick@timepath.co.uk | 265.9 | SUBMITTED | `First Name=id=eyMJR|name=eyMJR, Last Name=id=QfXMz|name=QfXMz, Company Name=id=yaxHZ|name=yaxHZ` |
-| 6 | Jessie Marlowe | jmarlowe@aperture.us | 148.9 | SUBMITTED | `First Name=id=JB9z6|name=JB9z6, Last Name=id=6iUtL|name=6iUtL, Company Name=id=MgTeH|name=MgTeH` |
-| 7 | Stan Hamm | shamm@sugarwell.org | 160.1 | SUBMITTED | `First Name=id=ZGmZe|name=ZGmZe, Last Name=id=jmg0E|name=jmg0E, Company Name=id=yN662|name=yN662` |
-| 8 | Michelle Norton | mnorton@aperture.us | 155.9 | SUBMITTED | `First Name=id=VHqyB|name=VHqyB, Last Name=id=Q7Egf|name=Q7Egf, Company Name=id=sYGB3|name=sYGB3` |
-| 9 | Stacy Shelby | sshelby@techdev.com | 133.8 | SUBMITTED | `First Name=id=14J0W|name=14J0W, Last Name=id=6QGSM|name=6QGSM, Company Name=id=1UWoO|name=1UWoO` |
-| 10 | Lara Palmer | lpalmer@timepath.co.uk | 250.3 | SUBMITTED | `First Name=id=5cxFs|name=5cxFs, Last Name=id=J016q|name=J016q, Company Name=id=G3vuF|name=G3vuF` |
+| 1 | John Smith | jsmith@itsolutions.co.uk | 291.8 | SUBMITTED | `First Name=id=sBE5l|name=sBE5l, Last Name=id=MLoOO|name=MLoOO, Company Name=id=BYpao|name=BYpao` |
+| 2 | Jane Dorsey | jdorsey@mc.com | 148.0 | SUBMITTED | `First Name=id=Z7gOW|name=Z7gOW, Last Name=id=sSkE0|name=sSkE0, Company Name=id=dOZKW|name=dOZKW` |
+| 3 | Albert Kipling | kipling@waterfront.com | 132.0 | SUBMITTED | `First Name=id=U3M4Q|name=U3M4Q, Last Name=id=aEocJ|name=aEocJ, Company Name=id=lvDE9|name=lvDE9` |
+| 4 | Michael Robertson | mrobertson@mc.com | 133.6 | SUBMITTED | `First Name=id=mFJYZ|name=mFJYZ, Last Name=id=MM43P|name=MM43P, Company Name=id=OP8Lf|name=OP8Lf` |
+| 5 | Doug Derrick | dderrick@timepath.co.uk | 250.0 | SUBMITTED | `First Name=id=vT5JG|name=vT5JG, Last Name=id=4GnSm|name=4GnSm, Company Name=id=AeRMV|name=AeRMV` |
+| 6 | Jessie Marlowe | jmarlowe@aperture.us | 133.7 | SUBMITTED | `First Name=id=ZsLUO|name=ZsLUO, Last Name=id=WNOaD|name=WNOaD, Company Name=id=pCkaJ|name=pCkaJ` |
+| 7 | Stan Hamm | shamm@sugarwell.org | 132.9 | SUBMITTED | `First Name=id=rzzMG|name=rzzMG, Last Name=id=GmGUw|name=GmGUw, Company Name=id=hXCzD|name=hXCzD` |
+| 8 | Michelle Norton | mnorton@aperture.us | 132.2 | SUBMITTED | `First Name=id=pEwVG|name=pEwVG, Last Name=id=Vlqrg|name=Vlqrg, Company Name=id=GRH9v|name=GRH9v` |
+| 9 | Stacy Shelby | sshelby@techdev.com | 133.6 | SUBMITTED | `First Name=id=7ks9B|name=7ks9B, Last Name=id=gkMEY|name=gkMEY, Company Name=id=NdaRN|name=NdaRN` |
+| 10 | Lara Palmer | lpalmer@timepath.co.uk | 251.3 | SUBMITTED | `First Name=id=JLg9J|name=JLg9J, Last Name=id=k7zA2|name=k7zA2, Company Name=id=MTjtf|name=MTjtf` |
 
 ## Captured Screenshots
 

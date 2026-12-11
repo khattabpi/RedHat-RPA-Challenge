@@ -45,9 +45,9 @@ MOCK_CHALLENGE_HTML = """<!doctype html>
     let correct = 0;
     const expected = [
       {
-        "First Name": "John", "Last Name": "Smith", "Company Name": "IT Solutions",
-        "Role in Company": "Analyst", "Address": "98 North Road",
-        "Email": "jsmith@itsolutions.co.uk", "Phone Number": "40716543298"
+        "First Name": "Abdulrahman", "Last Name": "Khattab", "Company Name": "Pi",
+        "Role in Company": "UiPath Developer", "Address": "Ismailia",
+        "Email": "aaa.khattab10@gmail.com", "Phone Number": "01115588729"
       },
       {
         "First Name": "Jane", "Last Name": "Dorsey", "Company Name": "MediCare",
@@ -154,8 +154,8 @@ def test_write_execution_reports(tmp_path: Path) -> None:
         rounds=[
             RoundExecutionResult(
                 round_number=1,
-                employee_name="John Smith",
-                email="jsmith@itsolutions.co.uk",
+                employee_name="Abdulrahman Khattab",
+                email="aaa.khattab10@gmail.com",
                 resolved_field_ids={"First Name": "id=abc|name=xyz"},
                 duration_ms=42.5,
                 status="SUBMITTED",
@@ -178,7 +178,7 @@ def test_write_execution_reports(tmp_path: Path) -> None:
     loaded = json.loads(json_path.read_text(encoding="utf-8"))
     assert loaded["status"] == "SUCCESS"
     assert loaded["outcome"]["verified"] is True
-    assert "John Smith" in md_path.read_text(encoding="utf-8")
+    assert "Abdulrahman Khattab" in md_path.read_text(encoding="utf-8")
 
 
 def test_end_to_end_browser_automation_against_mock_server(tmp_path: Path) -> None:
@@ -194,13 +194,13 @@ def test_end_to_end_browser_automation_against_mock_server(tmp_path: Path) -> No
     ws.append(list(REQUIRED_COLUMNS))
     ws.append(
         [
-            "John",
-            "Smith",
-            "IT Solutions",
-            "Analyst",
-            "98 North Road",
-            "jsmith@itsolutions.co.uk",
-            40716543298,
+            "Abdulrahman",
+            "Khattab",
+            "Pi",
+            "UiPath Developer",
+            "Ismailia",
+            "aaa.khattab10@gmail.com",
+            "01115588729",
         ]
     )
     ws.append(
@@ -252,3 +252,19 @@ def test_end_to_end_browser_automation_against_mock_server(tmp_path: Path) -> No
     finally:
         server.shutdown()
         server.server_close()
+
+
+def test_profile_json_matches_expected_developer_profile() -> None:
+    config = AppConfig()
+    assert config.profile_file.exists()
+    profile = json.loads(config.profile_file.read_text(encoding="utf-8"))
+    assert profile == {
+        "company_name": "Pi",
+        "first_name": "Abdulrahman",
+        "last_name": "Khattab",
+        "email": "aaa.khattab10@gmail.com",
+        "phone_number": "01115588729",
+        "role_in_company": "UiPath Developer",
+        "job_title": "UiPath Developer",
+        "address": "Ismailia",
+    }
