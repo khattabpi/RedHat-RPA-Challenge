@@ -1,0 +1,226 @@
+{
+  "run_id": "20261211T014646Z",
+  "started_at_utc": "2026-12-11T01:46:46Z",
+  "finished_at_utc": "2026-12-11T01:46:53Z",
+  "status": "SUCCESS",
+  "target_url": "https://rpachallenge.com/",
+  "headless": true,
+  "os_platform": "Linux-6.12.0-264.24.1.el10_3.x86_64-x86_64-with-glibc2.39",
+  "python_version": "3.12.16",
+  "log_file": "logs/rpa_challenge_20261211T014646Z.log",
+  "validation": {
+    "file_path": "/home/khattab/Projects/UiPath/rpa_challenge_linux/data/challenge.xlsx",
+    "sheet_name": "Sheet1",
+    "raw_columns": [
+      "First Name",
+      "Last Name ",
+      "Company Name",
+      "Role in Company",
+      "Address",
+      "Email",
+      "Phone Number"
+    ],
+    "normalized_columns": [
+      "First Name",
+      "Last Name",
+      "Company Name",
+      "Role in Company",
+      "Address",
+      "Email",
+      "Phone Number"
+    ],
+    "row_count": 10,
+    "valid": true,
+    "errors": []
+  },
+  "rounds": [
+    {
+      "round_number": 1,
+      "employee_name": "John Smith",
+      "email": "jsmith@itsolutions.co.uk",
+      "resolved_field_ids": {
+        "First Name": "id=XXAjY|name=XXAjY",
+        "Last Name": "id=DmTMv|name=DmTMv",
+        "Company Name": "id=XC2yX|name=XC2yX",
+        "Role in Company": "id=ksUus|name=ksUus",
+        "Address": "id=e9zfj|name=e9zfj",
+        "Email": "id=rZRbx|name=rZRbx",
+        "Phone Number": "id=JkmjK|name=JkmjK"
+      },
+      "duration_ms": 306.28515500575304,
+      "status": "SUBMITTED",
+      "error": null
+    },
+    {
+      "round_number": 2,
+      "employee_name": "Jane Dorsey",
+      "email": "jdorsey@mc.com",
+      "resolved_field_ids": {
+        "First Name": "id=1E0pO|name=1E0pO",
+        "Last Name": "id=YvKGx|name=YvKGx",
+        "Company Name": "id=0rrcK|name=0rrcK",
+        "Role in Company": "id=HBsMM|name=HBsMM",
+        "Address": "id=JgAJ0|name=JgAJ0",
+        "Email": "id=Rrm3a|name=Rrm3a",
+        "Phone Number": "id=FJEHQ|name=FJEHQ"
+      },
+      "duration_ms": 168.46730900579132,
+      "status": "SUBMITTED",
+      "error": null
+    },
+    {
+      "round_number": 3,
+      "employee_name": "Albert Kipling",
+      "email": "kipling@waterfront.com",
+      "resolved_field_ids": {
+        "First Name": "id=fRjKZ|name=fRjKZ",
+        "Last Name": "id=kvKPk|name=kvKPk",
+        "Company Name": "id=QDxhX|name=QDxhX",
+        "Role in Company": "id=xwX6R|name=xwX6R",
+        "Address": "id=riMpO|name=riMpO",
+        "Email": "id=2PN0g|name=2PN0g",
+        "Phone Number": "id=CuQwE|name=CuQwE"
+      },
+      "duration_ms": 146.5638519875938,
+      "status": "SUBMITTED",
+      "error": null
+    },
+    {
+      "round_number": 4,
+      "employee_name": "Michael Robertson",
+      "email": "mrobertson@mc.com",
+      "resolved_field_ids": {
+        "First Name": "id=RQyCI|name=RQyCI",
+        "Last Name": "id=XkX2Y|name=XkX2Y",
+        "Company Name": "id=shPPW|name=shPPW",
+        "Role in Company": "id=JlRN7|name=JlRN7",
+        "Address": "id=YSKyT|name=YSKyT",
+        "Email": "id=5LMxh|name=5LMxh",
+        "Phone Number": "id=Peo7t|name=Peo7t"
+      },
+      "duration_ms": 150.30244599620346,
+      "status": "SUBMITTED",
+      "error": null
+    },
+    {
+      "round_number": 5,
+      "employee_name": "Doug Derrick",
+      "email": "dderrick@timepath.co.uk",
+      "resolved_field_ids": {
+        "First Name": "id=eyMJR|name=eyMJR",
+        "Last Name": "id=QfXMz|name=QfXMz",
+        "Company Name": "id=yaxHZ|name=yaxHZ",
+        "Role in Company": "id=RHXaf|name=RHXaf",
+        "Address": "id=6xkgS|name=6xkgS",
+        "Email": "id=6v4uE|name=6v4uE",
+        "Phone Number": "id=Q3IKW|name=Q3IKW"
+      },
+      "duration_ms": 265.94294598908164,
+      "status": "SUBMITTED",
+      "error": null
+    },
+    {
+      "round_number": 6,
+      "employee_name": "Jessie Marlowe",
+      "email": "jmarlowe@aperture.us",
+      "resolved_field_ids": {
+        "First Name": "id=JB9z6|name=JB9z6",
+        "Last Name": "id=6iUtL|name=6iUtL",
+        "Company Name": "id=MgTeH|name=MgTeH",
+        "Role in Company": "id=D9tcL|name=D9tcL",
+        "Address": "id=z3d1T|name=z3d1T",
+        "Email": "id=tl1DC|name=tl1DC",
+        "Phone Number": "id=v3j4g|name=v3j4g"
+      },
+      "duration_ms": 148.87638499203604,
+      "status": "SUBMITTED",
+      "error": null
+    },
+    {
+      "round_number": 7,
+      "employee_name": "Stan Hamm",
+      "email": "shamm@sugarwell.org",
+      "resolved_field_ids": {
+        "First Name": "id=ZGmZe|name=ZGmZe",
+        "Last Name": "id=jmg0E|name=jmg0E",
+        "Company Name": "id=yN662|name=yN662",
+        "Role in Company": "id=lblTj|name=lblTj",
+        "Address": "id=8o50o|name=8o50o",
+        "Email": "id=QSjeV|name=QSjeV",
+        "Phone Number": "id=8cczS|name=8cczS"
+      },
+      "duration_ms": 160.08073900593445,
+      "status": "SUBMITTED",
+      "error": null
+    },
+    {
+      "round_number": 8,
+      "employee_name": "Michelle Norton",
+      "email": "mnorton@aperture.us",
+      "resolved_field_ids": {
+        "First Name": "id=VHqyB|name=VHqyB",
+        "Last Name": "id=Q7Egf|name=Q7Egf",
+        "Company Name": "id=sYGB3|name=sYGB3",
+        "Role in Company": "id=HQ6ep|name=HQ6ep",
+        "Address": "id=mZNEb|name=mZNEb",
+        "Email": "id=Rp19J|name=Rp19J",
+        "Phone Number": "id=dCZuv|name=dCZuv"
+      },
+      "duration_ms": 155.8696459978819,
+      "status": "SUBMITTED",
+      "error": null
+    },
+    {
+      "round_number": 9,
+      "employee_name": "Stacy Shelby",
+      "email": "sshelby@techdev.com",
+      "resolved_field_ids": {
+        "First Name": "id=14J0W|name=14J0W",
+        "Last Name": "id=6QGSM|name=6QGSM",
+        "Company Name": "id=1UWoO|name=1UWoO",
+        "Role in Company": "id=RCBwl|name=RCBwl",
+        "Address": "id=j55Z7|name=j55Z7",
+        "Email": "id=Yf90H|name=Yf90H",
+        "Phone Number": "id=gbUkb|name=gbUkb"
+      },
+      "duration_ms": 133.8157870050054,
+      "status": "SUBMITTED",
+      "error": null
+    },
+    {
+      "round_number": 10,
+      "employee_name": "Lara Palmer",
+      "email": "lpalmer@timepath.co.uk",
+      "resolved_field_ids": {
+        "First Name": "id=5cxFs|name=5cxFs",
+        "Last Name": "id=J016q|name=J016q",
+        "Company Name": "id=G3vuF|name=G3vuF",
+        "Role in Company": "id=rRHMT|name=rRHMT",
+        "Address": "id=KUjz0|name=KUjz0",
+        "Email": "id=5DXaR|name=5DXaR",
+        "Phone Number": "id=KHEUp|name=KHEUp"
+      },
+      "duration_ms": 250.32677900162525,
+      "status": "SUBMITTED",
+      "error": null
+    }
+  ],
+  "outcome": {
+    "congratulations_text": "Congratulations!",
+    "result_message": "Your success rate is 100% ( 70 out of 70 fields) in 2013 milliseconds",
+    "success_rate_percent": 100.0,
+    "fields_correct": 70,
+    "fields_total": 70,
+    "site_reported_ms": 2013,
+    "verified": true
+  },
+  "screenshots": [
+    "screenshots/01_initial_page.png",
+    "screenshots/02_challenge_started.png",
+    "screenshots/03_round_01_filled.png",
+    "screenshots/04_round_05_filled.png",
+    "screenshots/05_round_10_filled.png",
+    "screenshots/06_final_result.png"
+  ],
+  "error_message": null
+}
