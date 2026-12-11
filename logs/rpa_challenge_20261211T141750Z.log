@@ -1,0 +1,27 @@
+2026-12-11 16:17:50 | INFO     | rpa_challenge | Initialized RPA Challenge run 20261211T141750Z (headless=True)
+2026-12-11 16:17:50 | INFO     | rpa_challenge | Starting Playwright Chromium (headless=True) -> https://rpachallenge.com/
+2026-12-11 16:17:54 | INFO     | rpa_challenge | Opened RPA Challenge website successfully: Rpa Challenge
+2026-12-11 16:17:54 | INFO     | rpa_challenge | Captured screenshot: screenshots/01_initial_page.png
+2026-12-11 16:17:54 | INFO     | rpa_challenge | Clicking 'Download Excel' to fetch onboarding spreadsheet...
+2026-12-11 16:17:54 | INFO     | rpa_challenge | Saved downloaded Excel file (challenge.xlsx -> /home/khattab/Projects/UiPath/rpa_challenge_linux/data/challenge.xlsx)
+2026-12-11 16:17:54 | INFO     | rpa_challenge | Reading employee onboarding Excel file: /home/khattab/Projects/UiPath/rpa_challenge_linux/data/challenge.xlsx
+2026-12-11 16:17:54 | INFO     | rpa_challenge | Validated 10 employee records from sheet 'Sheet1' (raw headers=['First Name', 'Last Name ', 'Company Name', 'Role in Company', 'Address', 'Email', 'Phone Number'])
+2026-12-11 16:17:54 | INFO     | rpa_challenge | Clicked 'Start' button; challenge round 1 active.
+2026-12-11 16:17:54 | INFO     | rpa_challenge | Captured screenshot: screenshots/02_challenge_started.png
+2026-12-11 16:17:55 | INFO     | rpa_challenge | Captured screenshot: screenshots/03_round_01_filled.png
+2026-12-11 16:17:55 | INFO     | rpa_challenge | Submitted round 1/10 in 274.8 ms
+2026-12-11 16:17:55 | INFO     | rpa_challenge | Submitted round 2/10 in 148.3 ms
+2026-12-11 16:17:55 | INFO     | rpa_challenge | Submitted round 3/10 in 134.4 ms
+2026-12-11 16:17:55 | INFO     | rpa_challenge | Captured screenshot: screenshots/04_round_04_filled.png
+2026-12-11 16:17:55 | INFO     | rpa_challenge | Submitted round 4/10 in 248.6 ms
+2026-12-11 16:17:55 | INFO     | rpa_challenge | Submitted round 5/10 in 133.7 ms
+2026-12-11 16:17:56 | INFO     | rpa_challenge | Submitted round 6/10 in 133.6 ms
+2026-12-11 16:17:56 | INFO     | rpa_challenge | Submitted round 7/10 in 132.6 ms
+2026-12-11 16:17:56 | INFO     | rpa_challenge | Submitted round 8/10 in 133.3 ms
+2026-12-11 16:17:56 | INFO     | rpa_challenge | Submitted round 9/10 in 134.7 ms
+2026-12-11 16:17:56 | INFO     | rpa_challenge | Captured screenshot: screenshots/05_round_10_filled.png
+2026-12-11 16:17:56 | INFO     | rpa_challenge | Submitted round 10/10 in 249.8 ms
+2026-12-11 16:17:56 | INFO     | rpa_challenge | Final challenge output: Congratulations! | Your success rate is 100% ( 70 out of 70 fields) in 1849 milliseconds (verified=True)
+2026-12-11 16:17:56 | INFO     | rpa_challenge | Captured screenshot: screenshots/06_final_result.png
+2026-12-11 16:17:56 | INFO     | rpa_challenge | RPA Challenge workflow completed and verified successfully.
+2026-12-11 16:17:56 | INFO     | rpa_challenge | Execution reports saved: /home/khattab/Projects/UiPath/rpa_challenge_linux/reports/execution_report.json, /home/khattab/Projects/UiPath/rpa_challenge_linux/reports/execution_report.md

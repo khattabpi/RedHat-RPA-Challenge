@@ -15,8 +15,6 @@ class RoundExecutionResult:
     """Telemetry recorded for a single employee submission round."""
 
     round_number: int
-    employee_name: str
-    email: str
     resolved_field_ids: dict[str, str]
     duration_ms: float
     status: str
@@ -156,8 +154,8 @@ def write_execution_reports(
             [
                 "## Round-by-Round Execution",
                 "",
-                "| Round | Employee | Email | Duration (ms) | Status | Sample Dynamic Input IDs |",
-                "|------:|----------|-------|--------------:|--------|--------------------------|",
+                "| Round | Duration (ms) | Status | Sample Dynamic Input IDs |",
+                "|------:|--------------:|--------|--------------------------|",
             ]
         )
         for r in report.rounds:
@@ -165,8 +163,7 @@ def write_execution_reports(
                 f"{k}={v}" for k, v in list(r.resolved_field_ids.items())[:3]
             )
             lines.append(
-                f"| {r.round_number} | {r.employee_name} | {r.email} | "
-                f"{r.duration_ms:.1f} | {r.status} | `{sample_ids}` |"
+                f"| {r.round_number} | {r.duration_ms:.1f} | {r.status} | `{sample_ids}` |"
             )
         lines.append("")
 

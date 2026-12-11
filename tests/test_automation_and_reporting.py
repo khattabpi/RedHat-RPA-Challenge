@@ -154,8 +154,6 @@ def test_write_execution_reports(tmp_path: Path) -> None:
         rounds=[
             RoundExecutionResult(
                 round_number=1,
-                employee_name="Abdulrahman Khattab",
-                email="aaa.khattab10@gmail.com",
                 resolved_field_ids={"First Name": "id=abc|name=xyz"},
                 duration_ms=42.5,
                 status="SUBMITTED",
@@ -178,7 +176,11 @@ def test_write_execution_reports(tmp_path: Path) -> None:
     loaded = json.loads(json_path.read_text(encoding="utf-8"))
     assert loaded["status"] == "SUCCESS"
     assert loaded["outcome"]["verified"] is True
-    assert "Abdulrahman Khattab" in md_path.read_text(encoding="utf-8")
+    md_text = md_path.read_text(encoding="utf-8")
+    assert "| 1 | 42.5 | SUBMITTED |" in md_text
+    # Employee personal data must not be written into execution reports.
+    assert "employee_name" not in loaded["rounds"][0]
+    assert "email" not in loaded["rounds"][0]
 
 
 def test_end_to_end_browser_automation_against_mock_server(tmp_path: Path) -> None:

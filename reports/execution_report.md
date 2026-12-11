@@ -2,15 +2,15 @@
 
 ## Summary
 
-- **Run ID**: `20261211T123311Z`
+- **Run ID**: `20261211T141750Z`
 - **Status**: `SUCCESS`
-- **Started (UTC)**: `2026-12-11T12:33:11Z`
-- **Finished (UTC)**: `2026-12-11T12:33:18Z`
+- **Started (UTC)**: `2026-12-11T14:17:50Z`
+- **Finished (UTC)**: `2026-12-11T14:17:56Z`
 - **Target URL**: https://rpachallenge.com/
 - **Browser Mode**: `headless`
 - **Platform**: `Linux-6.12.0-264.24.1.el10_3.x86_64-x86_64-with-glibc2.39`
 - **Python**: `3.12.16`
-- **Log File**: `logs/rpa_challenge_20261211T123311Z.log`
+- **Log File**: `logs/rpa_challenge_20261211T141750Z.log`
 
 ## Input Data Validation
 
@@ -24,32 +24,32 @@
 ## Final Challenge Verification
 
 - **Headline**: Congratulations!
-- **Result Message**: Your success rate is 100% ( 70 out of 70 fields) in 1865 milliseconds
+- **Result Message**: Your success rate is 100% ( 70 out of 70 fields) in 1849 milliseconds
 - **Success Rate**: `100.00%`
 - **Fields Correct**: `70 / 70`
-- **Challenge Timer (ms)**: `1865`
+- **Challenge Timer (ms)**: `1849`
 - **Verification Passed**: `True`
 
 ## Round-by-Round Execution
 
-| Round | Employee | Email | Duration (ms) | Status | Sample Dynamic Input IDs |
-|------:|----------|-------|--------------:|--------|--------------------------|
-| 1 | John Smith | jsmith@itsolutions.co.uk | 291.8 | SUBMITTED | `First Name=id=sBE5l|name=sBE5l, Last Name=id=MLoOO|name=MLoOO, Company Name=id=BYpao|name=BYpao` |
-| 2 | Jane Dorsey | jdorsey@mc.com | 148.0 | SUBMITTED | `First Name=id=Z7gOW|name=Z7gOW, Last Name=id=sSkE0|name=sSkE0, Company Name=id=dOZKW|name=dOZKW` |
-| 3 | Albert Kipling | kipling@waterfront.com | 132.0 | SUBMITTED | `First Name=id=U3M4Q|name=U3M4Q, Last Name=id=aEocJ|name=aEocJ, Company Name=id=lvDE9|name=lvDE9` |
-| 4 | Michael Robertson | mrobertson@mc.com | 133.6 | SUBMITTED | `First Name=id=mFJYZ|name=mFJYZ, Last Name=id=MM43P|name=MM43P, Company Name=id=OP8Lf|name=OP8Lf` |
-| 5 | Doug Derrick | dderrick@timepath.co.uk | 250.0 | SUBMITTED | `First Name=id=vT5JG|name=vT5JG, Last Name=id=4GnSm|name=4GnSm, Company Name=id=AeRMV|name=AeRMV` |
-| 6 | Jessie Marlowe | jmarlowe@aperture.us | 133.7 | SUBMITTED | `First Name=id=ZsLUO|name=ZsLUO, Last Name=id=WNOaD|name=WNOaD, Company Name=id=pCkaJ|name=pCkaJ` |
-| 7 | Stan Hamm | shamm@sugarwell.org | 132.9 | SUBMITTED | `First Name=id=rzzMG|name=rzzMG, Last Name=id=GmGUw|name=GmGUw, Company Name=id=hXCzD|name=hXCzD` |
-| 8 | Michelle Norton | mnorton@aperture.us | 132.2 | SUBMITTED | `First Name=id=pEwVG|name=pEwVG, Last Name=id=Vlqrg|name=Vlqrg, Company Name=id=GRH9v|name=GRH9v` |
-| 9 | Stacy Shelby | sshelby@techdev.com | 133.6 | SUBMITTED | `First Name=id=7ks9B|name=7ks9B, Last Name=id=gkMEY|name=gkMEY, Company Name=id=NdaRN|name=NdaRN` |
-| 10 | Lara Palmer | lpalmer@timepath.co.uk | 251.3 | SUBMITTED | `First Name=id=JLg9J|name=JLg9J, Last Name=id=k7zA2|name=k7zA2, Company Name=id=MTjtf|name=MTjtf` |
+| Round | Duration (ms) | Status | Sample Dynamic Input IDs |
+|------:|--------------:|--------|--------------------------|
+| 1 | 274.8 | SUBMITTED | `First Name=id=fGIBW|name=fGIBW, Last Name=id=vh6lf|name=vh6lf, Company Name=id=RydND|name=RydND` |
+| 2 | 148.3 | SUBMITTED | `First Name=id=wsrOM|name=wsrOM, Last Name=id=J4CMQ|name=J4CMQ, Company Name=id=V3QLm|name=V3QLm` |
+| 3 | 134.4 | SUBMITTED | `First Name=id=Hu4P2|name=Hu4P2, Last Name=id=afgmi|name=afgmi, Company Name=id=AY2Fq|name=AY2Fq` |
+| 4 | 248.6 | SUBMITTED | `First Name=id=unweK|name=unweK, Last Name=id=IqOtq|name=IqOtq, Company Name=id=sIa8E|name=sIa8E` |
+| 5 | 133.7 | SUBMITTED | `First Name=id=3pxIJ|name=3pxIJ, Last Name=id=pWHJ3|name=pWHJ3, Company Name=id=PnrHF|name=PnrHF` |
+| 6 | 133.6 | SUBMITTED | `First Name=id=jXSTo|name=jXSTo, Last Name=id=48Kab|name=48Kab, Company Name=id=Oo1g3|name=Oo1g3` |
+| 7 | 132.6 | SUBMITTED | `First Name=id=iVJrx|name=iVJrx, Last Name=id=1MdJ9|name=1MdJ9, Company Name=id=LdYQE|name=LdYQE` |
+| 8 | 133.3 | SUBMITTED | `First Name=id=xLxUi|name=xLxUi, Last Name=id=69aXQ|name=69aXQ, Company Name=id=HIU0P|name=HIU0P` |
+| 9 | 134.7 | SUBMITTED | `First Name=id=CxqK8|name=CxqK8, Last Name=id=T5IIU|name=T5IIU, Company Name=id=530mt|name=530mt` |
+| 10 | 249.8 | SUBMITTED | `First Name=id=ZtDAq|name=ZtDAq, Last Name=id=Xtu7x|name=Xtu7x, Company Name=id=qHbmR|name=qHbmR` |
 
 ## Captured Screenshots
 
 - `screenshots/01_initial_page.png`
 - `screenshots/02_challenge_started.png`
 - `screenshots/03_round_01_filled.png`
-- `screenshots/04_round_05_filled.png`
+- `screenshots/04_round_04_filled.png`
 - `screenshots/05_round_10_filled.png`
 - `screenshots/06_final_result.png`

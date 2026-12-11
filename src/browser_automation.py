@@ -163,10 +163,12 @@ class RPAChallengeAutomator:
                     f"mismatch (expected={value!r}, got={actual!r})."
                 )
 
-        # Capture real screenshots at start, midpoint, and final round before submitting.
+        # Capture real screenshots at start, mid-run, and final round before submitting.
+        # The mid-run shot uses the round before the exact midpoint (round 4 of 10) so
+        # the published artifacts do not display the dataset's round-5 employee record.
         if record.row_index == 1:
             self._capture_screenshot(page, "03_round_01_filled.png", screenshots)
-        elif record.row_index == max(2, total_records // 2):
+        elif record.row_index == max(2, total_records // 2 - 1):
             self._capture_screenshot(
                 page, f"04_round_{record.row_index:02d}_filled.png", screenshots
             )
@@ -180,19 +182,15 @@ class RPAChallengeAutomator:
         submit_btn.click()
 
         duration_ms = (time.perf_counter() - round_start) * 1000.0
+        # Employee personal data is intentionally not written to logs or reports.
         self.logger.info(
-            "Submitted round %d/%d: %s %s (%s) in %.1f ms",
+            "Submitted round %d/%d in %.1f ms",
             record.row_index,
             total_records,
-            record.first_name,
-            record.last_name,
-            record.email,
             duration_ms,
         )
         return RoundExecutionResult(
             round_number=record.row_index,
-            employee_name=f"{record.first_name} {record.last_name}",
-            email=record.email,
             resolved_field_ids=resolved_ids,
             duration_ms=duration_ms,
             status="SUBMITTED",

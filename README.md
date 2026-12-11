@@ -34,7 +34,7 @@ An independent, standalone Python 3 and Playwright automation project built for 
 6. For each validated employee record:
    - Dynamically locates each `<input>` by anchoring on its visible `<label>` text (surviving randomized `id`/`name` attributes and changing grid positions after every submit).
    - Fills all 7 fields and verifies each `input_value()` matches the expected value before clicking **Submit**.
-   - Logs per-round timing and dynamically resolved field IDs.
+   - Logs per-round timing and dynamically resolved field IDs (employee names and emails are deliberately not written to logs or reports).
 7. Extracts and verifies the final completion screen (`Congratulations!`, `100%`, `70 out of 70 fields`) and writes structured reports (`reports/execution_report.json` and `reports/execution_report.md`), execution logs (`logs/`), and screenshots (`screenshots/`).
 
 ## Architecture
@@ -44,7 +44,7 @@ The project uses a modular, layered Python design with no hardcoded machine-spec
 1. **Configuration (`src/config.py`)**: `AppConfig` resolves all workspace paths (`data/`, `screenshots/`, `reports/`, `logs/`) dynamically relative to the project root and centralizes runtime settings (`url`, `headless`, `timeout_ms`, `skip_download`).
 2. **Excel Ingestion & Validation (`src/excel_handler.py`)**: `load_and_validate_excel()` loads `Sheet1` with `openpyxl`/`pandas`, strips header whitespace (`'Last Name '` -> `'Last Name'`), normalizes numeric cells (such as phone numbers), validates schema and every row (`EmployeeRecord`), and raises `DataValidationError` before browser submission if any field fails checks.
 3. **Browser Automation (`src/browser_automation.py`)**: `RPAChallengeAutomator` drives Playwright Chromium, downloads `challenge.xlsx` via `expect_download()`, clicks **Start**, locates each dynamic `<input>` via label-anchored selectors (`_resolve_input_by_label`) rather than brittle randomized `id`/`name` attributes, verifies `input_value()` after filling, captures milestone screenshots, and parses/verifies the final score via `parse_challenge_result()`.
-4. **Logging & Reporting (`src/logger_setup.py`, `src/reporter.py`)**: Streams structured logs to stdout and `logs/rpa_challenge_<UTC_TIMESTAMP>.log`, and persists `reports/execution_report.json` and `reports/execution_report.md` with per-round timing, dynamically resolved field IDs, and outcome verification.
+4. **Logging & Reporting (`src/logger_setup.py`, `src/reporter.py`)**: Streams structured logs to stdout and `logs/rpa_challenge_<UTC_TIMESTAMP>.log`, and persists `reports/execution_report.json` and `reports/execution_report.md` with per-round timing, dynamically resolved field IDs, and outcome verification. Challenge employee personal data (names, emails) is intentionally excluded from logs and reports.
 5. **CLI & Wrapper (`src/main.py`, `run.sh`)**: Exposes `--headless`, `--headed`, `--skip-download`, `--input-file`, `--setup`, and `--test` entry points.
 
 ## Project Structure
@@ -142,9 +142,9 @@ Or directly via `pytest`:
 
 ## Outputs
 
-- **Input Data**: `data/challenge.xlsx` (official 10-employee challenge dataset)
+- **Input Data**: `data/challenge.xlsx` (official 10-employee challenge dataset, re-downloaded from rpachallenge.com on every live run). It contains the site's own sample employee records and is kept unmodified because the website scores submissions against them; these sample records are not the developer profile.
 - **Developer Profile**: `data/profile.json`
-- **Screenshots**: `screenshots/01_initial_page.png` through `screenshots/06_final_result.png`
+- **Screenshots**: `01_initial_page.png`, `02_challenge_started.png`, `03_round_01_filled.png`, `04_round_04_filled.png` (mid-run), `05_round_10_filled.png`, `06_final_result.png` in `screenshots/`
 - **Reports**: `reports/execution_report.json` and `reports/execution_report.md`
 - **Logs**: `logs/rpa_challenge_<UTC_TIMESTAMP>.log`
 
